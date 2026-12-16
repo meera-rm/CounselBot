@@ -507,7 +507,9 @@ docker images | grep qdrant
 
 ## Test Results
 
-Access control enforcement verified with 10 test scenarios across 8 demo users:
+### Access Control Enforcement (Screenshots)
+
+Verified with 10 test scenarios across 8 demo users:
 
 <details>
 <summary>gc.sharma — General Counsel (All matters)</summary>
