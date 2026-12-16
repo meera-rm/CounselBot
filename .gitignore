@@ -1,4 +1,14 @@
+.venv/
 .env
 /Claude outputs
 *.zip
 *.sql
+node_modules/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pyc
+.coverage
+dist/
+build/
+qdrant_storage/

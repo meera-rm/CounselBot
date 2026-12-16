@@ -1,0 +1,37 @@
+[project]
+name = "counselbot-assignment"
+version = "0.1.0"
+description = "Legal RAG with auth and access control"
+readme = "README.md"
+authors = [
+    { name = "Meera", email = "raamesh.meera@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "docling>=2.157.0",
+    "fastapi>=0.166.0",
+    "fastembed>=0.9.1",
+    "openai>=3.66.0",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic>=2.14.4",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "qdrant-client>=1.20.0",
+    "redis>=8.2.0",
+    "sqlglot>=30.40.0",
+    "uvicorn>=0.56.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]

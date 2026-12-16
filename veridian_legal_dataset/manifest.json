@@ -153,7 +153,8 @@
     "collection": "litigation",
     "access_roles": [
       "litigation_counsel",
-      "general_counsel"
+      "general_counsel",
+      "corporate_counsel"
     ],
     "matter_id": "MTR-031",
     "format": "pdf"
