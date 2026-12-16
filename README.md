@@ -509,29 +509,50 @@ docker images | grep qdrant
 
 Access control enforcement verified with 10 test scenarios across 8 demo users:
 
-### gc.sharma — General Counsel (All matters)
+<details>
+<summary>gc.sharma — General Counsel (All matters)</summary>
+
 ![gc.sharma test](screenshots/gc_sharma.png)
+</details>
 
-### adv.rao — Corporate Counsel (MTR-017 Falcon)
+<details>
+<summary>adv.rao — Corporate Counsel (MTR-017 Falcon)</summary>
+
 ![adv.rao test](screenshots/adv_rao.png)
+</details>
 
-### adv.nair — Corporate Counsel (MTR-031 Meridian)
+<details>
+<summary>adv.nair — Corporate Counsel (MTR-031 Meridian)</summary>
+
 ![adv.nair test 1](screenshots/adv_nair_1.png)
 ![adv.nair test 2](screenshots/adv_nair_2.png)
 ![adv.nair test 3](screenshots/adv_nair_3.png)
+</details>
 
-### adv.khan — Litigation Counsel (MTR-031 Meridian, MTR-044 NovaGen)
+<details>
+<summary>adv.khan — Litigation Counsel (MTR-031 Meridian, MTR-044 NovaGen)</summary>
+
 ![adv.khan test](screenshots/adv_khan.png)
+</details>
 
-### adv.iyer — Litigation Counsel (MTR-044 NovaGen)
+<details>
+<summary>adv.iyer — Litigation Counsel (MTR-044 NovaGen)</summary>
+
 ![adv.iyer test 1](screenshots/adv_iyer_1.png)
 ![adv.iyer test 2](screenshots/adv_iyer_2.png)
+</details>
 
-### comp.deshpande — Compliance Officer (MTR-023 Harbor)
+<details>
+<summary>comp.deshpande — Compliance Officer (MTR-023 Harbor)</summary>
+
 ![comp.deshpande test](screenshots/comp_deshpande.png)
+</details>
 
-### comp.bose — Compliance Officer (No matters)
+<details>
+<summary>comp.bose — Compliance Officer (No matters)</summary>
+
 ![comp.bose test](screenshots/comp_bose.png)
+</details>
 
 ### Hybrid RAG Quality: Dense vs Hybrid vs Hybrid+Rerank
 
