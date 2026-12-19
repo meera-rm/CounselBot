@@ -512,6 +512,12 @@ docker images | grep qdrant
 Verified with 10 test scenarios across 8 demo users:
 
 <details>
+<summary>Login Page — All 8 Demo Users</summary>
+
+![Login page](screenshots/login.png)
+</details>
+
+<details>
 <summary>gc.sharma — General Counsel (All matters)</summary>
 
 ![gc.sharma test](screenshots/gc_sharma.png)
