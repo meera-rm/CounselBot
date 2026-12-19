@@ -556,6 +556,12 @@ Verified with 10 test scenarios across 8 demo users:
 ![comp.bose test](screenshots/comp_bose.png)
 </details>
 
+<details>
+<summary>para.sneha — Paralegal (MTR-017 Falcon)</summary>
+
+![para.sneha test](screenshots/para_sneha.png)
+</details>
+
 ### Hybrid RAG Quality: Dense vs Hybrid vs Hybrid+Rerank
 
 **Retrieval quality comparison on 5 legal queries:**
